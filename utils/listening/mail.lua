@@ -1,0 +1,15 @@
+local addon_name, _namespace = ...
+
+_namespace.listener:RegisterEventFunction("CLOSE_INBOX_ITEM", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_CLOSED", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_FAILED", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_INBOX_UPDATE", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_LOCK_SEND_ITEMS", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_SEND_INFO_UPDATE", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_SEND_SUCCESS", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_SHOW", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_SUCCESS", EventProc)
+_namespace.listener:RegisterEventFunction("MAIL_UNLOCK_SEND_ITEMS", EventProc)
+_namespace.listener:RegisterEventFunction("SEND_MAIL_COD_CHANGED", EventProc)
+_namespace.listener:RegisterEventFunction("SEND_MAIL_MONEY_CHANGED", EventProc)
+_namespace.listener:RegisterEventFunction("UPDATE_PENDING_MAIL", EventProc)

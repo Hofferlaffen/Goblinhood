@@ -1,0 +1,3 @@
+local addon_name, _namespace = ...
+
+_namespace.listener = utils.Frame("Frame", "listener")

@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Goblinhood
+## Notes: AH scanner and data logger.
+## Author: Phaddic
+## Category: Auctions
+## Version: 0.1.0
+## RequiredDeps:
+## X-Curse-Project-ID: 999999
+## SavedVariables: GoblinhoodDB
+## SavedVariablesPerCharacter: GoblinhoodDB_character
+## LoadSavedVariablesFirst: 1
+## IconTexture: Interface\Icons\inv_feather_11
+## IconAtlas: Interface\Icons\inv_feather_11
+## AddonCompartmentFunc: Goblinhood_OnCompartmentClick
+
+config.lua
+utils/frame.lua
+Goblinhood.lua
+
