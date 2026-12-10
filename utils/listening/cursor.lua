@@ -1,0 +1,3 @@
+local addon_name, _namespace = ...
+
+local _listener = _namespace.vars.listener

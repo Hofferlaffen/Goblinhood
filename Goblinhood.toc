@@ -6,14 +6,24 @@
 ## Version: 0.1.0
 ## RequiredDeps:
 ## X-Curse-Project-ID: 999999
-## SavedVariables: GoblinhoodDB
-## SavedVariablesPerCharacter: GoblinhoodDB_character
+## SavedVariables: Goblinhood
+## SavedVariablesPerCharacter: Goblinhood_character
 ## LoadSavedVariablesFirst: 1
 ## IconTexture: Interface\Icons\inv_feather_11
 ## IconAtlas: Interface\Icons\inv_feather_11
 ## AddonCompartmentFunc: Goblinhood_OnCompartmentClick
 
 config.lua
+utils/_init_.lua
+utils/game_constants.lua
+utils/base.lua
+utils/time.lua
 utils/frame.lua
+scanning/_init_.lua
+scanning/commodity_orderbook_scanner.lua
+execution/_init_.lua
+execution/commodity_sniper.lua
+ah_window.lua
 Goblinhood.lua
+
 
